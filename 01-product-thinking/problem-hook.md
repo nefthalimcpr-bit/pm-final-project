@@ -6,15 +6,15 @@
 
 ## 1. Chosen scenario
 
-**Path:** _StreamLine Spotlight (B2C) · RouteLogic Velocity (B2B) · my own initiative_
+**Path:**_RouteLogic Velocity (B2B)_
 
-_One line on why you picked it._
+_I pick it because I would like to work with B2B software or apps. Also I like optimizing things._
 
 ## 2. The strategic crisis
 
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 
-> If we do nothing for 12 months, the company will…
+> Keep losing renewals and expansion deals to leaner competitors. Enterprise accounts will treat RouteLogic as the "powerful but painful" option and migrate workflows to simpler tools. Net revenue retention would decline, and the brand would shift from market leader to legacy incumbent.
 
 ## 3. The moment of misery
 
