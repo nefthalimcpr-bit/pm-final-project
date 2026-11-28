@@ -6,7 +6,7 @@
 
 ## 1. Chosen scenario
 
-**Path:**_RouteLogic Velocity (B2B)_
+**Path:**_ RouteLogic Velocity (B2B)_
 
 _I pick it because I would like to work with B2B software or apps. Also I like optimizing things._
 
