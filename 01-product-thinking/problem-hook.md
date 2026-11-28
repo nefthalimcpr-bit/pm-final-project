@@ -32,7 +32,7 @@ _One urgent sentence fusing the business risk and the user pain, your pitch for 
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-For frontline logistics coordinators, we will deliver a role-based, exception-first workspace that resolves shipments in fewer steps, because enterprise accounts are already evaluating simpler alternatives and every renewal cycle puts revenue at risk.
+> For frontline logistics coordinators, we will deliver a role-based, exception-first workspace that resolves shipments in fewer steps, because enterprise accounts are already evaluating simpler alternatives and every renewal cycle puts revenue at risk.
 
 ## 6. Cold-read self-review
 
@@ -41,8 +41,14 @@ _Read your hook back as a skeptical stakeholder. If you don't feel the urgency, 
 | Question | Your answer |
 |---|---|
 | Is the business risk high-stakes enough to justify a new initiative? | _____ |
+Yes, conditionally: this is a high-stakes threat, not a minor inconvenience, if you can show it in the data. Validate with: churn or contraction among enterprise accounts, lost-deal reasons citing complexity, rising support tickets, NPS or CSAT trends, and the ARR tied to renewals in the next 12 months. Without those numbers it's a hypothesis.
 | Is the moment of misery systemic, or just an edge case? | _____ |
+Likely systemic, because the burden stems from the product's architecture (breadth, duplicated entry, alert design), not a single workflow. Test it by checking whether the workaround (spreadsheets, side channels) appears across multiple accounts, roles, and shifts. If it appears in only one customer or one process, treat it as an edge case and scope down.
 | Does the value proposition actually remove the obstacle? | _____ |
+It's specific, but only if the measurable outcome is tied to the workaround. Test it:
+- It targets a named user, the coordinator.
+- It addresses a named behavior, leaving the product for spreadsheets and chat.
+- It should be measured by time-to-resolution, clicks per task, and share of work completed in-product.
 
 ## 7. Finalized hypothesis _(complete in Module 3)_
 
