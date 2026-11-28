@@ -40,11 +40,11 @@ _Read your hook back as a skeptical stakeholder. If you don't feel the urgency, 
 
 | Question | Your answer |
 |---|---|
-| Is the business risk high-stakes enough to justify a new initiative? | _____ |
+| Is the business risk high-stakes enough to justify a new initiative? |
 Yes, conditionally: this is a high-stakes threat, not a minor inconvenience, if you can show it in the data. Validate with: churn or contraction among enterprise accounts, lost-deal reasons citing complexity, rising support tickets, NPS or CSAT trends, and the ARR tied to renewals in the next 12 months. Without those numbers it's a hypothesis.
-| Is the moment of misery systemic, or just an edge case? | _____ |
+| Is the moment of misery systemic, or just an edge case? |
 Likely systemic, because the burden stems from the product's architecture (breadth, duplicated entry, alert design), not a single workflow. Test it by checking whether the workaround (spreadsheets, side channels) appears across multiple accounts, roles, and shifts. If it appears in only one customer or one process, treat it as an edge case and scope down.
-| Does the value proposition actually remove the obstacle? | _____ |
+| Does the value proposition actually remove the obstacle? |
 It's specific, but only if the measurable outcome is tied to the workaround. Test it:
 - It targets a named user, the coordinator.
 - It addresses a named behavior, leaving the product for spreadsheets and chat.
