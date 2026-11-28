@@ -20,19 +20,19 @@ _Keep losing renewals and expansion deals to leaner competitors. Enterprise acco
 
 _The specific point where the product fails the user, forcing a manual workaround (Google, spreadsheets, group texts, a competitor)._
 
-> The user is currently forced to…
+> The user is currently forced to leave the product to do their real work. A coordinator spots a delayed shipment, then opens a spreadsheet to track exceptions, email or chat to confirm status, a carrier portal or Google to check tracking, and finally returns to RouteLogic to re-enter updates. The suite becomes a system of record to feed, not a tool that helps.
 
 ## 4. Problem hook
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-> We must solve [business risk] by addressing [user pain]…
+> We must solve enterprise retention churn to leaner rivals by addressing coordinators' wasted hours on admin work in a suite that was supposed to make them faster.
 
 ## 5. Value proposition
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For **[who]**, we will **[value]** because **[urgent why]**.
+For frontline logistics coordinators, we will deliver a role-based, exception-first workspace that resolves shipments in fewer steps, because enterprise accounts are already evaluating simpler alternatives and every renewal cycle puts revenue at risk.
 
 ## 6. Cold-read self-review
 
