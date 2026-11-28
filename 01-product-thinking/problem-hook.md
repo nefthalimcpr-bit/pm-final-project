@@ -38,8 +38,8 @@ _Who it's for, the new value, and why it's urgent to launch now._
 
 _Read your hook back as a skeptical stakeholder. If you don't feel the urgency, that's your data._
 
-| Question | Your answer |
-|---|---|
+| Question |
+|---|
 | Is the business risk high-stakes enough to justify a new initiative? |
 Yes, conditionally: this is a high-stakes threat, not a minor inconvenience, if you can show it in the data. Validate with: churn or contraction among enterprise accounts, lost-deal reasons citing complexity, rising support tickets, NPS or CSAT trends, and the ARR tied to renewals in the next 12 months. Without those numbers it's a hypothesis.
 | Is the moment of misery systemic, or just an edge case? |
