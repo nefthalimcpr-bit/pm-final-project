@@ -1,6 +1,7 @@
 USER RESEARCH NOTES
 UXR-01 · Diego, delivery driver, 3 yrs
 "To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead."
+
 UXR-02 · Fleet dispatcher, mid-size 3PL
 "I reassign a route and the driver doesn't see it for ten, fifteen minutes. By then they've driven the wrong way. We keep a WhatsApp group as the real system."
 UXR-03 · Elena, driver
