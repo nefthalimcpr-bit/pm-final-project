@@ -7,7 +7,7 @@
 ## Responses
 
 **Moment of misery / red flag #1:**
-  -The app is hard to use with too many features that don't get use by the people that use it daily
+-The app is hard to use with too many features that don't get use by the people that use it daily
 
 **Moment of misery / red flag #2:**
   - It's loading times and slow real time information could be due to the excesive over engineering of the product features that take bandwith away from the core solution
