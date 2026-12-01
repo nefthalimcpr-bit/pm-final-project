@@ -8,8 +8,10 @@
 
 **Moment of misery / red flag #1:**
   -The app is hard to use with too many features that don't get use by the people that use it daily
+
 **Moment of misery / red flag #2:**
   - It's loading times and slow real time information could be due to the excesive over engineering of the product features that take bandwith away from the core solution
+
 **Moment of misery / red flag #3:**
   - There often error with the routes for certain scenarios not being taken in account like offline use or changes in the routes do to other external factors like blockades, constructions zones that are not being able to be picked up by data or be modified internally.
 **Product Health & Insights Summary (Claude's output):**
