@@ -56,10 +56,3 @@ Drop-off is a good leading indicator, but the outcome that matters is how many c
 | **North-star** | Percent of compliance checks completed in-platform |
 | **Leading indicator** | 25% decrease in compliance log drop-off |
 | **Supporting** | Median time to complete the compliance check |
-
-## Open Items to Confirm
-
-- **Time baseline:** earlier notes used 11.6 minutes and this scoring uses 14.6. Confirm the correct figure and use it across all deliverables.
-- **Guardrail target:** "must not exceed 14.6 minutes" only blocks making things worse. Add a target time to aim for.
-- **Satisfaction guardrail:** 2.2 is near the floor of the scale, so it can barely fall. Consider adding a guardrail on data accuracy, since pre-filling a compliance form can introduce wrong entries with regulatory risk.
-- **Persona consistency:** earlier work anchored on the delivery driver and this scoring uses the coordinator. B1, B4 and B6 hold up for either, but the final deliverables should use one persona throughout.
