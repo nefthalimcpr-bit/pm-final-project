@@ -52,7 +52,7 @@ It's specific, but only if the measurable outcome is tied to the workaround. Tes
 
 ## 7. Finalized hypothesis _(complete in Module 3)_
 
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
+> Based on drivers telling us they skip the app, and on data showing the compliance check takes 11.6 minutes against a 3 minute goal, I believe that making the compliance check shorter and simpler for delivery drivers will help them finish stops with fewer delays. I will measure this by a 25% drop in drivers who quit the compliance log halfway. I will protect the speed of the live data screens, so they stay as fast as they are today. I will decide go or no-go after 4 weeks.
 
 ## Link to full artifact
 
