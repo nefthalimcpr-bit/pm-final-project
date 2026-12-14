@@ -3,10 +3,10 @@
 **Team:** 2 engineers + 1 designer + 1 CS lead
 
 ## Strategic anchors
-- **Persona:** _(not set)_
-- **Primary metric:** _(not set)_
-- **Moment of misery:** _(not set)_
-- **Guardrail:** _(not set)_
+- **Persona:** _Driver Coordinator_
+- **Primary metric:** _Completeing Compliance Checklist_
+- **Moment of misery:** _When they need to use outside manual tools instead of the platforms to completes tasks in the compliance checklist log since it slow and might have outdate information_
+- **Guardrail:** _Not going over the time it already takes for that specific tool._
 
 ## Scoring
 | Feature | Value | Effort | Quadrant | Decision | Rationale |
