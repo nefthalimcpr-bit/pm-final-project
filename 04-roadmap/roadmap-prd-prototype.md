@@ -40,3 +40,6 @@
 ### ✂ Cut List
 - **B7 Contextual AI ETA Display**, They are not using it
 - **B8 Fleet Analytics Manager View**, Other user focuses manager and sales
+
+<img width="1037" height="610" alt="image" src="https://github.com/user-attachments/assets/7e5b928b-ea88-4db4-bc8d-f3fafb10c44e" />
+
