@@ -6,25 +6,25 @@
 
 ## Responses
 
-The "Now" feature I'm scoping
+**The "Now" feature I'm scoping**
 
 One-Click Compliance Checklist. One button opens a single screen that shows all the routes I coordinate and the compliance checklist for each. Most answers are pre-filled from past data, so I only need to review the 2 or 3 items flagged as risky, then submit.
 
-My finalized Must-Haves (after overriding the AI)
-One screen, opened from one button, that shows my routes and their checklists
-Pre-fill from historical data, so most fields are already complete
-Flagged items shown first, so I only input the risky ones
-Dropdown rows I can edit in place, where changes update the checklist behind the scenes
-An optional advanced edit for deeper changes, which I can skip when I don't need it
-One-tap submit with a clear confirmation
-Saved progress, so I can resume after an interruption
-A history log of what I've already done
-Live update, so the submitted check shows in the live view right away
-What I demoted from Must to Should or Won't, and why
+**My finalized Must-Haves (after overriding the AI)**
+- One screen, opened from one button, that shows my routes and their checklists
+- Pre-fill from historical data, so most fields are already complete
+- Flagged items shown first, so I only input the risky ones
+- Dropdown rows I can edit in place, where changes update the checklist behind the scenes
+- An optional advanced edit for deeper changes, which I can skip when I don't need it
+- One-tap submit with a clear confirmation
+- Saved progress, so I can resume after an interruption
+- A history log of what I've already done
+- Live update, so the submitted check shows in the live view right away
+- What I demoted from Must to Should or Won't, and why
 
 I demoted everything related to AI and smart integrations that doesn't affect the checklist right now. These items would be complex engineering projects that don't fit this sprint, and the coordinator can still finish a check without them. Rule-based pre-fill from history is enough to test the hypothesis. The AI work can return in a later release, once the core flow is proven.
 
-One thing my PRD makes explicit that a vague brief would have missed
+**One thing my PRD makes explicit that a vague brief would have missed**
 
 The supporting pieces that reduce the coordinator's mental load: confirmation settings, notifications, clear buttons, and a history log of what has already been done. A vague brief would only say "make the check faster." The PRD spells out that speed also depends on knowing what is done, what is saved, and what still needs attention.
 
