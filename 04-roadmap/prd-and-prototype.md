@@ -33,4 +33,4 @@ The supporting pieces that reduce the coordinator's mental load: confirmation se
 My PRD planned three screens, but the goal was to do everything from one screen with one button. The prototype fixed this with expandable dropdown rows. I can edit directly in a row, and the change updates behind the scenes. Advanced changes are optional and tucked behind it. I updated the PRD so the entry point, the checklist and the confirmation all live on one screen, and the "3 screens" requirement became "one screen with expandable rows."
 
 - **My shareable prototype URL:** _[(Route Logic Compliance Checks)](https://route-check-storysmith.lovable.app)_
-- **YouTube Video:** _[(Route Logic One Clic Prototype Video Compliance Checks)]([https://route-check-storysmith.lovable.app](https://youtu.be/I0XLHdPauq0))_
+- **YouTube Video:** _[(Route Logic One Clic Prototype Video Compliance Checks)](https://youtu.be/I0XLHdPauq0)_
