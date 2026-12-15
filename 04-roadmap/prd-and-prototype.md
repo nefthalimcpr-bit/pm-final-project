@@ -28,11 +28,8 @@ I demoted everything related to AI and smart integrations that doesn't affect th
 
 The supporting pieces that reduce the coordinator's mental load: confirmation settings, notifications, clear buttons, and a history log of what has already been done. A vague brief would only say "make the check faster." The PRD spells out that speed also depends on knowing what is done, what is saved, and what still needs attention.
 
-Where the prototype revealed a gap in my PRD logic (what I updated)
+**Where the prototype revealed a gap in my PRD logic (what I updated)**
 
 My PRD planned three screens, but the goal was to do everything from one screen with one button. The prototype fixed this with expandable dropdown rows. I can edit directly in a row, and the change updates behind the scenes. Advanced changes are optional and tucked behind it. I updated the PRD so the entry point, the checklist and the confirmation all live on one screen, and the "3 screens" requirement became "one screen with expandable rows."
 
-Two things to check before you submit
-Match the screen requirement. If your PRD still says "exactly 3 screens," change it to one screen so the PRD and prototype agree.
-Notifications. On your roadmap, driver alert notifications (B6) are in the Next lane. Make sure the notifications in this PRD only cover the coordinator's check, such as submit and save confirmations, so scope doesn't creep into B6.
 - **My shareable prototype URL:** _[(Route Logic Compliance Checks)](https://route-check-storysmith.lovable.app)_
