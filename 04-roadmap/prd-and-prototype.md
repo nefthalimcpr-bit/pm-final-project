@@ -34,3 +34,8 @@ My PRD planned three screens, but the goal was to do everything from one screen 
 
 - **My shareable prototype URL:** _[(Route Logic Compliance Checks)](https://route-check-storysmith.lovable.app)_
 - **YouTube Video:** _[(Route Logic One Clic Prototype Video Compliance Checks)](https://youtu.be/I0XLHdPauq0)_
+
+<img width="1433" height="955" alt="Screenshot 2026-12-15 075325" src="https://github.com/user-attachments/assets/8b0ee050-a26d-4b2f-a867-f98681401245" />
+<img width="1567" height="957" alt="Screenshot 2026-12-15 075349" src="https://github.com/user-attachments/assets/0017800f-1151-4b54-a682-2fa5b2745bc7" />
+<img width="1581" height="952" alt="Screenshot 2026-12-15 075424" src="https://github.com/user-attachments/assets/60140406-9c6b-4174-afe6-85f2a5414fff" />
+
